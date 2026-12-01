@@ -23,8 +23,12 @@
 
 **Libraries & frameworks**
 
-![Qt 6](https://img.shields.io/badge/Qt_6-41CD52?style=for-the-badge&logo=qt&logoColor=white) ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white) ![Open3D](https://img.shields.io/badge/Open3D-1B3A4B?style=for-the-badge&logo=open3d&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white) ![Eigen](https://img.shields.io/badge/Eigen-1B4D89?style=for-the-badge)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white) ![Open3D](https://img.shields.io/badge/Open3D-1B3A4B?style=for-the-badge&logo=open3d&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white) ![Qt 6](https://img.shields.io/badge/Qt_6-41CD52?style=for-the-badge&logo=qt&logoColor=white) ![Eigen](https://img.shields.io/badge/Eigen-1B4D89?style=for-the-badge)
 
 **Platforms & tooling**
 
 ![ARM](https://img.shields.io/badge/ARM-0091BD?style=for-the-badge&logo=arm&logoColor=white) ![GPU](https://img.shields.io/badge/GPU-76B900?style=for-the-badge&logo=nvidia&logoColor=white) ![RISC-V](https://img.shields.io/badge/RISC--V-283272?style=for-the-badge&logo=riscv&logoColor=white) ![FPGA](https://img.shields.io/badge/FPGA-3D5A80?style=for-the-badge) ![Linux ARM64](https://img.shields.io/badge/Linux_ARM64-1D1D1D?style=for-the-badge&logo=linux&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) ![CMake](https://img.shields.io/badge/CMake-064F8C?style=for-the-badge&logo=cmake&logoColor=white)
+
+<a href="https://www.gitanimals.org/en-US?utm_medium=image&utm_source=ShixuanLiu9527&utm_content=line">
+  <img src="https://render.gitanimals.org/lines/ShixuanLiu9527" width="800" height="80" />
+</a>
