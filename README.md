@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Shixuan Liu 🦔
+# 👋 Hi, I'm Shixuan Liu
 
 ### Focus Areas
 
