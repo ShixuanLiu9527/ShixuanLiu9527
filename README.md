@@ -2,9 +2,9 @@
 
 ### Focus Areas
 
-- 🔭 **Astronomy algorithms** — star identification, gyro-aided attitude estimation, theodolite calibration, and telescope control.
-- 🔧 **Embedded systems** — FPGA RTL, embedded Linux, real-time signal processing, and ARM/NPU inference.
-- 🧠 **AI infra** — CUDA development, edge inference deployment, RKNN/NPU integration, and real-time model pipelines.
+- 🔭 **Astronomy Algorithms** — High-performance Star Identification; Error Modeling, Calibration, and Control Algorithms for Alt-Az/Equatorial Mounts.
+- 🔧 **Embedded systems** — Embedded Linux/MCU Development; ARM/NPU inference and FPGA Development.
+- 🧠 **AI infra** — CUDA/GPU and Edge Inference Development; NPU integration.
 
 ### Tech Stack
 
