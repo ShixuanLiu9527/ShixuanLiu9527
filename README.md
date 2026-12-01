@@ -2,9 +2,11 @@
 
 ### Focus Areas
 
-- 🔭 **Astronomy Algorithms** — High-performance Star Identification; Error Modeling, Calibration, and Control Algorithms for Alt-Az/Equatorial Mounts.
-- 🔧 **Embedded systems** — Embedded Linux/MCU Development; ARM/NPU inference and FPGA Development.
-- 🧠 **AI infra** — CUDA/GPU and Edge Inference Development; NPU integration.
+- 🔭 **Astronomical Algorithms**
+  - High-Performance Star Identification
+  - Error Modeling, Calibration, and Control Algorithms for Alt-Azimuth and Equatorial Mounts
+- 🧩 **Embedded Systems** — Embedded Linux and MCU Development; ARM and NPU Inference; FPGA Development
+- 🧠 **AI Infrastructure** — Edge AI Model Deployment; GPU/NPU Operator and Framework Development
 
 ### Tech Stack
 
