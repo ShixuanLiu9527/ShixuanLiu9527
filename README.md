@@ -30,5 +30,5 @@
 ![ARM](https://img.shields.io/badge/ARM-0091BD?style=for-the-badge&logo=arm&logoColor=white) ![GPU](https://img.shields.io/badge/GPU-76B900?style=for-the-badge&logo=nvidia&logoColor=white) ![RISC-V](https://img.shields.io/badge/RISC--V-283272?style=for-the-badge&logo=riscv&logoColor=white) ![FPGA](https://img.shields.io/badge/FPGA-3D5A80?style=for-the-badge) ![Linux ARM64](https://img.shields.io/badge/Linux_ARM64-1D1D1D?style=for-the-badge&logo=linux&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) ![CMake](https://img.shields.io/badge/CMake-064F8C?style=for-the-badge&logo=cmake&logoColor=white)
 
 <a href="https://www.gitanimals.org/en-US?utm_medium=image&utm_source=ShixuanLiu9527&utm_content=line">
-  <img src="https://render.gitanimals.org/lines/ShixuanLiu9527" width="1000" height="80" />
+  <img src="https://render.gitanimals.org/lines/ShixuanLiu9527" width="1000" height="120" />
 </a>
